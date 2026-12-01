@@ -6,7 +6,7 @@ const canvasC = document.getElementById("c");
 
 const config = {
   birthdate: "June 26, 2026",
-  firstName: "Armish",
+  firstName: "Code Diamond",
 };
 
 function hideEverything() {
